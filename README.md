@@ -1,1 +1,1 @@
-rac project
+rac project .
